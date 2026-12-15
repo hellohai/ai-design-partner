@@ -5,6 +5,7 @@
 ## What's in the kit
 - `design-partner/SKILL.md`: the design partner itself.
 - `templates/DECISIONS-template.md`: a blank decision log for each project.
+- `templates/PLAYBOOK-template.md`: one playbook that collects lessons across all your projects.
 - This guide.
 
 ## 1. Make it yours (5 min)
@@ -30,6 +31,7 @@
   > "Use the design partner skill. Our users drop off on the onboarding checklist. I want to redesign it."
 - Expect it to **frame first** and ask 1–3 questions before showing anything. That's the point.
 - At the end of the round, save the decision log it gives you and bring it back next session.
+- **Optional:** copy `PLAYBOOK-template.md` to one place outside your projects (for example `~/design/PLAYBOOK.md`) and tell the skill where it is. Each round it proposes one takeaway; approve the good ones and the playbook grows into principles it applies by default.
 
 ## Tips
 - **Small tweaks skip the ceremony.** "Tighten the spacing on the card" gets done without framing.

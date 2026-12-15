@@ -15,12 +15,15 @@ Assembling UI quickly is the easy part. The hard part is knowing what the experi
 5. **Fine-tooth-comb check.** Design system, consistency, copy, states, edge cases and accessibility.
 6. **Critique and takeaway.** A candid review against the framing and one principle to carry forward.
 
+It also keeps an optional **design playbook** that sits outside any one project. Takeaways you approve go on a "watching" list, and lessons that show up in 2–3 projects become principles the skill applies by default. It stays capped at about 20 one-line principles, so it gets smarter without getting heavy.
+
 ## What's here
 
 | Path | What it is |
 | --- | --- |
 | `design-partner/SKILL.md` | The skill itself |
 | `templates/DECISIONS-template.md` | A blank decision log to copy into each project |
+| `templates/PLAYBOOK-template.md` | A cross-project playbook of lessons and principles |
 | `SETUP.md` | 15-minute setup guide |
 
 ## Quick start
