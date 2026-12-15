@@ -5,11 +5,13 @@
 ## What's in the kit
 - `design-partner/SKILL.md`: the design partner itself.
 - `templates/DECISIONS-template.md`: a blank decision log for each project.
+- `templates/PLAYBOOK-template.md`: a blank design playbook, shared across all your projects.
 - This guide.
 
 ## 1. Make it yours (5 min)
 - Open `SKILL.md` and scroll to **My context** at the bottom.
-- Fill in four lines: your product, your users, where your design system lives, and a few products your users already know.
+- Fill in five lines: your product, your users, where your design system lives, where your design playbook lives, and a few products your users already know.
+- Copy `PLAYBOOK-template.md` somewhere every project can reach (a team repo, a shared drive folder, a Notion page) as `PLAYBOOK.md`. That's the playbook location.
 - In step 3, replace `[your design system: ...]` with where your styles live (a Figma library, a tokens file, or a component repo).
 - That's it. Leave the rest as is until you've run a few rounds.
 
@@ -30,6 +32,7 @@
   > "Use the design partner skill. Our users drop off on the onboarding checklist. I want to redesign it."
 - Expect it to **frame first** and ask 1–3 questions before showing anything. That's the point.
 - At the end of the round, save the decision log it gives you and bring it back next session.
+- Save the updated playbook too. It's what makes project ten better than project one.
 
 ## Tips
 - **Small tweaks skip the ceremony.** "Tighten the spacing on the card" gets done without framing.

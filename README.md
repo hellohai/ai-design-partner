@@ -8,12 +8,16 @@ Assembling UI quickly is the easy part. The hard part is knowing what the experi
 
 ## How a round works
 
-1. **Pick up where you left off.** Reads your project's `DECISIONS.md` and flags anything that contradicts an earlier decision.
+1. **Pick up where you left off.** Reads your project's `DECISIONS.md` and your shared design playbook, flags anything that contradicts an earlier decision, and lists the lessons it's bringing in.
 2. **Frame before building.** Problem, who, message, success and constraints, then challenges the brief if it aims at the wrong problem.
 3. **Explore directions.** Two or three strategically different options, each with its bet and tradeoff, plus a recommendation.
 4. **Build with the design system only.** Styles and tokens by name, no made-up values. Gaps get logged as proposals.
 5. **Fine-tooth-comb check.** Design system, consistency, copy, states, edge cases and accessibility.
-6. **Critique and takeaway.** A candid review against the framing and one principle to carry forward.
+6. **Critique and takeaway.** A candid review against the framing and one principle to carry forward, added to the playbook.
+
+## Gets better over time
+
+Each project's decision log remembers that project. The **design playbook** remembers all of them. Every round's takeaway goes into one shared `PLAYBOOK.md`. When a lesson shows up in three projects, Claude proposes promoting it to a principle it applies by default. When a project contradicts a principle, it proposes narrowing or retiring it. You approve every change, so the playbook stays short and trusted.
 
 ## What's here
 
@@ -21,6 +25,7 @@ Assembling UI quickly is the easy part. The hard part is knowing what the experi
 | --- | --- |
 | `design-partner/SKILL.md` | The skill itself |
 | `templates/DECISIONS-template.md` | A blank decision log to copy into each project |
+| `templates/PLAYBOOK-template.md` | A blank design playbook, shared across all your projects |
 | `SETUP.md` | 15-minute setup guide |
 
 ## Quick start
